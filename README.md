@@ -75,6 +75,8 @@ Awesome software projects sub-categorized by focus.
 
 - ![Awesome](media/icon/awesome.png) [Quantarctica](https://www.npolar.no/quantarctica/) – User-configurable [QGIS](#platforms) basemap for Antarctica with high-quality, peer-reviewed, free and open Antarctic scientific data
 - [US Water Quality by ZIP Code](https://github.com/artakulov/us-water-quality-data) – Drinking water quality data for 6,300+ US ZIP codes derived from EPA records, with an open API at api.zipcheckup.com. CC BY 4.0.
+- [HyGeoWorks Benchmarks](https://github.com/hygeoworks/hygeoworks-benchmarks) – Open verification dataset of 69 hydraulic, stormwater, and geotechnical benchmark cases cross-checked against EPA SWMM 5.2.4, FHWA HDS-5/HEC-22/HEC-18, and ACADS with a Zenodo DOI archive (CC BY 4.0)
+
 
 | ▲ [Top](#awesome-open-hydrology) |
 
