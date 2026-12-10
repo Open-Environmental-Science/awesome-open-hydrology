@@ -84,6 +84,7 @@ Awesome software projects sub-categorized by focus.
 
 - [Basic Geoscience Cheat Sheet](https://static.squarespace.com/static/549dcda5e4b0a47d0ae1db1e/54a06d6ee4b0d158ed95f696/54a06d6fe4b0d158ed95fff0/1295033898443/Cheatsheet_basic.pdf) – Cheat Sheet for Basic Geoscience
 - [Geophysics Cheat Sheet](https://static.squarespace.com/static/549dcda5e4b0a47d0ae1db1e/54a06d6ee4b0d158ed95f696/54a06d70e4b0d158ed9603f5/1350658645407/Cheatsheet_geophysics.pdf) – Cheat Sheet for Geophysics
+- [Freshwater Ion Charge Balance](https://github.com/dongzhenzhen123/water-ion-balance/blob/main/FIELD_GUIDE.md) – Worked field chemistry worksheet for converting major ions to equivalents and checking the signed charge balance
 
 
 | ▲ [Top](#awesome-open-hydrology) |
