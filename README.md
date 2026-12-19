@@ -65,6 +65,7 @@ Awesome software projects sub-categorized by focus.
 ### Data Mining
 <a name="data-mining"></a>
 
+- [AquaScope](https://github.com/Rekin226/aquascope) – ![Python](media/icon/python.png) Python package and in-browser explorer for river discharge and water data from 39 data sources in one schema, with flood frequency analysis and exports to HEC-RAS, HEC-HMS, SWMM and MODFLOW 6
 - [dwdweather2](https://github.com/panodata/dwdweather2) – ![Python](media/icon/python.png) Python client to access weather data from Deutscher Wetterdienst (DWD), the federal meteorological service in Germany
 - [Hydrodata](https://github.com/cheginit/hydrodata) – ![Python](media/icon/python.png) A Python software stack for accessing hydrology and climatology data through web services
 
