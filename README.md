@@ -67,6 +67,7 @@ Awesome software projects sub-categorized by focus.
 
 - [dwdweather2](https://github.com/panodata/dwdweather2) – ![Python](media/icon/python.png) Python client to access weather data from Deutscher Wetterdienst (DWD), the federal meteorological service in Germany
 - [Hydrodata](https://github.com/cheginit/hydrodata) – ![Python](media/icon/python.png) A Python software stack for accessing hydrology and climatology data through web services
+- [River Atlas](https://github.com/ThamaraiselvanS2005/river-atlas/tree/main/river_atlas) – ![Python](media/icon/python.png) Compare water quality readings between stations by shared month or matching sampling date
 
 
 | ▲ [Top](#awesome-open-hydrology) |
