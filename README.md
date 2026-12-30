@@ -77,7 +77,7 @@ Awesome software projects sub-categorized by focus.
 - [US Water Quality by ZIP Code](https://github.com/artakulov/us-water-quality-data) – Drinking water quality data for 6,300+ US ZIP codes derived from EPA records, with an open API at api.zipcheckup.com. CC BY 4.0.
 
 | ▲ [Top](#awesome-open-hydrology) |
-
+- [US Certified Well-Water Testing Labs (49 States, 1,475 Labs)](https://github.com/founden-bot/us-well-water-testing-labs) - CC BY 4.0 CSV/JSON dataset of 1,475 state-certified commercial residential well-water testing laboratories across 49 US states plus 51 state/DC public well-water testing programs ([Zenodo DOI](https://doi.org/10.5281/zenodo.25785522), [Interactive Directory](https://labweave.co/labs/well-water)).
 
 ## Tutorials and Cheat Sheets
 <a name="tutorials-and-cheat-sheets"></a>
