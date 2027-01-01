@@ -67,6 +67,7 @@ Awesome software projects sub-categorized by focus.
 
 - [dwdweather2](https://github.com/panodata/dwdweather2) – ![Python](media/icon/python.png) Python client to access weather data from Deutscher Wetterdienst (DWD), the federal meteorological service in Germany
 - [Hydrodata](https://github.com/cheginit/hydrodata) – ![Python](media/icon/python.png) A Python software stack for accessing hydrology and climatology data through web services
+- [Water Level Logger](https://github.com/beisekenovnail/water-level-logger) – ![JavaScript](media/icon/javascript.png) Browser page that turns Solinst Levelogger and Barologger files into water depth and salinity, with charts and CSV export
 
 
 | ▲ [Top](#awesome-open-hydrology) |
